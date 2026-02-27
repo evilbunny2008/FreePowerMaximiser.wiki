@@ -69,7 +69,7 @@ The power plan we are on now is simply unbelievably good value for houses with b
 
 The daily connection fee is $2.07 per day, but if you don't import power from the grid between 6pm and 8pm at night you get a discount of $1/day.
 
-The plan does time of use billing with off peak being 11am to 2pm every day of the year, peak between 4pm and 11pm and should the rest of the time.
+The plan does time of use billing with off peak being 11am to 2pm every day of the year, peak between 4pm and 11pm and shoulder the rest of the time.
 
 If you export between 4pm and 9pm you get 6c per kWhr, if you export between 6pm and 8pm you get a 15c FiT for the first 10kWhrs.
 
