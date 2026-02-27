@@ -8,7 +8,9 @@ Those with home battery systems are in a unique place where they can soak up all
 
 Firstly you will need a system capable of running python scripts, however all development and testing has been done on Debian 13/Trixie but should work on other Linux based operating systems. No idea if a Windows environment will work at all.
 
-### Step 0 - Dependency, the astral library is needed to calculate when the solar system stops being very productive and this will vary depending on both how westerly your panels face and their tilt.
+### Step 0 - Dependencies
+
+The astral library is needed to calculate when the solar system stops being productive. This will vary depending on both how westerly your panels face and their tilt. This tends to occur when the sun drops below 20-25 degrees above the horizon.
 
 ```
 apt install python3-astral
