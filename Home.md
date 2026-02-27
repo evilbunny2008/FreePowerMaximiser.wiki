@@ -2,7 +2,7 @@
 
 This project exists because there is so much day time power being produced in Australia from small scale roof top solar systems that most days the wholesale price is negative meaning energy retailers are paid if their customers use power from the grid.
 
-Those with home battery systems are in a unique place where they can soak up all this free power and then use it at other times of the day, or get a higher price for exports to the grid in the evening reducing the pay off time for their battery systems.
+Those with home battery systems are in a unique position to be able to soak up free power between 11am and 2pm and then use it at other times of the day, or get a higher price for exports to the grid in the evening which will reduce the pay off time for their battery systems.
 
 ## How to install FreePowerMaximiser?
 
